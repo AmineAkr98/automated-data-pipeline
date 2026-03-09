@@ -1,0 +1,75 @@
+{
+  "vocabulaire": {
+    "positif": [
+      [1.5, "une légère hausse"],
+      [4.5, "une hausse mesurée"],
+      [7.5, "une hausse modérée"],
+      [18.5, "une hausse notable"],
+      [30.0, "une forte hausse"],
+      [50.0, "une hausse exceptionnelle"],
+      [999, "une explosion"]
+    ],
+    "negatif": [
+      [1.5, "un léger recul"],
+      [4.5, "une baisse mesurée"],
+      [7.5, "une baisse modérée"],
+      [18.5, "un recul notable"],
+      [30.0, "une forte baisse"],
+      [50.0, "une baisse majeure"],
+      [999, "un effondrement"]
+    ],
+    "valeur": {
+      "positif": "s'élève à",
+      "negatif": "se recule à"
+    }
+  },
+
+  "analyse_sectorielle": {
+    "introduction_secteur": {
+      "positif": [
+        "Le {secteur} progresse de {variation}%, tiré par"
+      ],
+      "negatif": [
+        "Le {secteur} recule de {variation}%, affecté par"
+      ]
+    },
+    "liaisons_sous_secteurs": {
+      "contribution_positive": "qui contribue avec",
+      "contribution_negative": "qui pèse avec",
+      "equilibre": "tandis que"
+    }
+  },
+"couples_phrases_par_intensite": {
+  "faible": {
+    "positif": [
+      "cette stabilité, portée par ",
+      "malgré une baisse dans "
+    ],
+    "negatif": [
+      "ce léger recul, dû à ",
+      "malgré une hausse dans "
+    ]
+  },
+  "moyen": {
+    "positif": [
+      "cette hausse, portée par ",
+      "tandis qu'une baisse affecte "
+    ],
+    "negatif": [
+      "cette baisse, liée à ",
+      "tandis qu'une hausse soutient "
+    ]
+  },
+  "fort": {
+    "positif": [
+      "cette forte hausse, soutenue par ",
+      "en dépit d'une baisse dans "
+    ],
+    "negatif": [
+      "ce fort recul, causé par ",
+      "en dépit d'une hausse dans "
+    ]
+  }
+}
+
+}

@@ -1,0 +1,37 @@
+----- START 09/03/2026  0:01:06,53 ----- 
+
+>>> Lancement ChangesBct: C:\Users\Dell 6540\chatbotMacroEco\ChatBot\BCT\RPA\ChangesBct.py
+ [ChangesBct] exécuté (code 0)
+--- stdout ChangesBct ---
+ Données ajoutées dans Excel.
+
+--- stderr ChangesBct ---
+(aucune erreur)
+ ChangesBct exécuté avec succès. last_success=2026-03-09
+
+>>> Lancement AvoirBct: C:\Users\Dell 6540\chatbotMacroEco\ChatBot\BCT\RPA\AvoirBct.py
+ [AvoirBct] exécuté (code 0)
+--- stdout AvoirBct ---
+ Données ajoutées dans Excel.
+
+--- stderr AvoirBct ---
+(aucune erreur)
+ AvoirBct exécuté avec succès. last_success=2026-03-09
+
+>>> Lancement VGR: C:\Users\Dell 6540\chatbotMacroEco\ChatBot\BCT\RPA\VGR.py
+ [VGR] exécuté (code 1)
+--- stdout VGR ---
+1 - Données déjà présentes dans Excel.
+
+--- stderr VGR ---
+(aucune erreur)
+Traceback (most recent call last):
+  File "C:\Users\Dell 6540\chatbotMacroEco\ChatBot\BCT\RPA\Scraping_Master.py", line 260, in <module>
+    main()
+  File "C:\Users\Dell 6540\chatbotMacroEco\ChatBot\BCT\RPA\Scraping_Master.py", line 252, in main
+    print(f" \u274c {key} a échoué (code {result}), sera réessayé à {next_time}", flush=True)
+  File "C:\Users\Dell 6540\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 1: character maps to <undefined>
+----- EXIT 09/03/2026  0:01:27,05 code=1 ----- 

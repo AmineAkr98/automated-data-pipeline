@@ -1,0 +1,81 @@
+{
+  "pib": {
+    "template": [
+      "En {annee}, la croissance économique s'est établie à {variation_pib}% , {details_pib}.",
+      "Toutefois, {mot_variation_decomposition} du solde des échanges extérieurs a modéré la croissance de {variation_decomposition}%, en raison de {mot_variation_importations} du volume des importations ({variation_importations}%) et {mot_variation_exportations} du volume des exportations ({variation_exportations}%)."
+    ]
+  },
+
+  "secteurs": {
+    "template": [
+      "La croissance globale a atteint {variation_pib}%, soutenue principalement par {mot_variation_agriculture} de l'agriculture de {variation_agriculture}% et {mot_variation_construction} de {variation_construction}% dans la construction, tandis que les services ont affiché {mot_services} de {variation_services}%, {details_services}.",
+      "Les industries manufacturières ont enregistré {mot_industries_manufacturières} de {variation_industries_manufacturières}%, {details_industries_manufacturières}.",
+      "En revanche, les industries non manufacturières ont affiché {mot_industries_non_manufacturières} de {variation_industries_non_manufacturières}%, {details_industries_non_manufacturières}."
+    ]
+  },
+
+  "MM": {
+    "template": [
+      "À fin {annee}, la masse monétaire M3 a connu {mot_m3} de {m3_actuel}%, contre {m3_prec}% un an auparavant.",
+      "La masse monétaire M1 (monnaie en circulation et dépôts à vue) a affiché {mot_m1} pour atteindre {m1_actuel}%, contre {m1_prec}% un an auparavant.",
+      "Les billets et monnaies en circulation ont enregistré {mot_bmc} de {bmc_actuel}% en {annee} en g.a , contre  {bmc_prec}% en {annee_precedente}.",
+      "De leur côté, les dépôts à vue auprès des banques ont connu {mot_depots} de {depots_actuel}% contre {depots_prec}% un an auparavant."
+    ]
+  },
+
+  "CP": {
+    "template": [
+      "{etat_masse}",
+      "• {mot_créances_sur_l_économie} du rythme de croissance des créances sur l'économie ({créances_sur_l_économie_actuel:.1f}% en {annee}, contre {créances_sur_l_économie_prec:.1f}% en {annee_precedente});",
+      "• {mot_créances_sur_l_etat} des créances nettes sur l'État ({créances_sur_l_etat_actuel:.1f}% en {annee}, contre {créances_sur_l_etat_prec:.1f}% en {annee_precedente});",
+      "• {mot_avoirs_exterieurs_nets} au niveau des avoirs extérieurs nets ({avoirs_exterieurs_nets_actuel:.1f}% en {annee}, contre {avoirs_exterieurs_nets_prec:.1f}% en {annee_precedente})."
+    ]
+  },
+
+  "balance_commerciale": {
+    "template": [
+      "À fin {annee}, le déficit de la balance commerciale affiche {mot_variation_solde} de {variation_solde}%, avec {mot_variation_taux_de_couverture} ({variation_taux_de_couverture}%) du taux de couverture des importations par les exportations pour {mot_valeur_taux_de_couverture} {valeur_taux_de_couverture}%.",
+      "Les exportations ont affiché {mot_exportations} ({variation_exportations}%), {details_exportations}.",
+      "Les importations ont enregistré {mot_importations} ({variation_importations}%), {details_importations}."
+    ]
+  },
+  "deficit":{
+    "template":[
+      "Comme le déficit commercial affiche {mot_variation_balance}, le déficit courant {mot_valeur_def} {deficit} Mds DT({pib}% du PIB) à fin {annee}, contre {deficit_prec} Mds DT ({pib_prec}% du PIB) en {annee_prec};",
+      "Ce résultat est essentiellement attribuable à {mot_variation_tourisme} des recettes touristiques ({variation_tourisme}%), se situant à {tourisme} Mds DT en {annee} contre {tourisme_prec} Mds DT une année auparavant et à {mot_variation_dias} de {variation_dias}% des transferts de la diaspora ({diaspora} Mds DT contre {diaspora_prec} Mds DT en {annee_prec});" ,
+      "Par ailleurs, les recettes générées par le tourisme, couplées aux transferts de la diaspora ont atteint {couples} Mds DT à fin {annee}, représentant ~{part_couple}% du service de la dette extérieure."
+    ]
+  },
+  "chomage":{
+    "template":[
+      "La population active a enregistré {mot_variation_population} de {variation_population}%, s’établissant à {population} mille d’individus {annee} contre {population_prec} mille au trimestre précédent;",
+      "Parallèlement, le nombre de chômeurs {mot_valeur_chomeurs} {chomeurs} mille d’individus contre {chomeurs_prec} mille {annee_prec};",
+      "Toutefois, {mot_variation_taux} du taux de chômage des jeunes atteignant {taux_chomage}% contre {taux_chomage_prec}% au trimestre précédent."
+    ]
+
+  },
+  "solde_budgetaire": {
+    "template": [
+      "À fin {annee}, le solde budgétaire {mot_valeur_dif} {valeur_solde} Mds DT, contre {solde_prec} Mds dT un an auparavant .",
+      "Les recettes de l'État ont enregistré {mot_variation_recettes} de {variation_recettes}%, s'établissant à {recettes_act} Mds DT contre {recette_prec} Mds DT un an auparavant. Cette évolution s'explique principalement par {mot_variation_recettes_fiscales} des recettes fiscales de {variation_recettes_fiscales}%, atteignant {recettes_fiscales_act} Mds DT, représentant environ {part_%}% du total.",
+      "Les dépenses de l'État ont affiché {mot_depense_act_details} de {variation_depense_act_details}% pour s'établir à {depense_act} Mds DT contre {depense_prec} Mds DT une année auparavant, {details_depense_act_details}."
+    ]
+  },
+
+  "Dettes": {
+    "template": [
+      "À fin {annee_actuelle}, la dette de l'État a enregistré {mot_variation_dette_etat} de {variation_dette_etat} par rapport à une année auparavant;",
+      "La dette interne a affiché {mot_variation_dette_interieur} de {variation_dette_interieur} par rapport à fin {annee_precedente}, représentant ainsi {part_interieur_actuel} de la dette publique, contre {part_interieur_prec} en {annee_precedente};",
+      "En revanche, la dette externe a connu {mot_variation_dette_exterieur} de {variation_dette_exterieur}, représentant {part_exterieur_actuel} du total de la dette à fin {annee_actuelle}, contre {part_exterieur_prec} en {annee_precedente};",
+      "Le service de la dette publique {mot_valeur_deference} un total de {service_de_dettes_actuel} à fin {annee_actuelle}, enregistrant ainsi {mot_variation_service_de_dettes} de {variation_service_de_dettes} par rapport à l'année précédente."
+    ]
+  },
+
+  "Inflation": {
+    "template": [
+      "L'inflation s'est établie à {variation_ensemble}% en {annee} contre {ensemble_prec}% une année auparavant.",
+      "Cette {mot_top_contributeurs} s'explique par la variation des prix entre {annee} et {annee_prec} en glissement annuel, {details_top_contributeurs}.",
+      "Parallèlement, l'inflation sous-jacente (hors produits alimentaires et énergie) a {mot_variation_ens_hors_energie}, passant de {ens_hors_energie_prec}% en {annee_prec} à {variation_ens_hors_energie}% en {annee}."
+    ]
+  }
+}

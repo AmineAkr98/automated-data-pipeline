@@ -1,0 +1,17 @@
+beautifulsoup4==4.13.5
+camelot-py==1.0.0
+PyMuPDF==1.25.4
+fuzzywuzzy==0.18.0
+openpyxl==3.1.5
+pandas==2.3.2
+pdf2image==1.17.0
+pdfplumber==0.11.5
+playwright==1.50.0
+pytesseract==0.3.13
+python-dateutil==2.9.0.post0
+python-pptx==1.0.2
+pywin32==310
+rapidfuzz==3.14.1
+requests==2.32.5
+tabulate==0.9.0
+win10toast==0.9
